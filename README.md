@@ -1,2 +1,2 @@
-# mind-and-margin
-MIND &amp; MARGIN Digital Products Website
+# Digital store
+Digital Products Website
